@@ -20,7 +20,7 @@
 
 ## 📸 Screenshots
 
-![Screenshot](./assets/images/screenshot.jpeg)
+![Screenshot](./assets/images/screenshot.gif)
 
 ---
 
